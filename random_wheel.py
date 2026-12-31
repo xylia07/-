@@ -19,7 +19,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.title("🎡 命運隨機輪盤")
+st.title("🎡 超炫炮隨機輪盤")
 st.markdown('<p class="subtitle">把選項交給命運，轉出今天的答案！</p>', unsafe_allow_html=True)
 
 raw = st.text_area(
