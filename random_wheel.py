@@ -2,7 +2,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 import json
 
-st.set_page_config(page_title="命運隨機輪盤", page_icon="🎡", layout="centered")
+st.set_page_config(page_title="超炫炮隨機輪盤", page_icon="🎡", layout="centered")
 
 st.markdown("""
 <style>
