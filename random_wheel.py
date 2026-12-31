@@ -9,7 +9,13 @@ st.markdown("""
   .stApp { background: radial-gradient(circle at top, #28245a 0%, #111329 55%, #090b18 100%); color: white; }
   h1 { text-align:center; color:#fff; letter-spacing:2px; }
   .subtitle { text-align:center; color:#c9c8ee; margin-top:-8px; margin-bottom:22px; }
-  div[data-testid="stTextArea"] label { color:#eee !important; }
+  div[data-testid="stTextArea"] textarea {
+    background: #ffffff !important;
+    color: #666666 !important;
+    -webkit-text-fill-color: #666666 !important;
+    border: 1px solid rgba(193,181,255,.65) !important;
+    border-radius: 16px !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
